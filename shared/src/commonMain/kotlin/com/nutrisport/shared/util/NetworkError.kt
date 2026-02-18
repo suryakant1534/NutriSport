@@ -1,0 +1,15 @@
+package com.nutrisport.shared.util
+
+enum class NetworkError : Error {
+    REQUEST_TIMEOUT,
+    UNAUTHORIZED,
+    CONFLICT,
+    TOO_MANY_REQUESTS,
+    NO_INTERNET,
+    PAYLOAD_TOO_LARGE,
+    INTERNAL_SERVER_ERROR,
+    BAD_GATEWAY,
+    SERVICE_UNAVAILABLE,
+    SERIALIZATION_ERROR,
+    UNKNOWN;
+}

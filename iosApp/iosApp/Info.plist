@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+
+	<!-- Launch Screen -->
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+
+	<!-- KMP Auth -->
+	<key>GIDServerClientID</key>
+    <string>316058417096-1bdqngtq7t2iko69f1ibrsoidimdirfs.apps.googleusercontent.com</string>
+
+    <key>GIDClientID</key>
+    <string>316058417096-kop0qf40tne98f40n2uvsenc6io001up.apps.googleusercontent.com</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+      <dict>
+        <key>CFBundleURLSchemes</key>
+        <array>
+          <string>com.googleusercontent.apps.316058417096-kop0qf40tne98f40n2uvsenc6io001up</string>
+        </array>
+      </dict>
+    </array>
+
+</dict>
+</plist>
